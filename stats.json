@@ -1,0 +1,32 @@
+{
+ "repo": "5500-maps-sweco-no-apis-for-agents-by-agentpopulation",
+ "title": "maps.sweco.no API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 5582,
+ "unique_urls": 5582,
+ "services": 1,
+ "formats": {
+  "json": 5582
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 5582
+ },
+ "tested_range": {
+  "min": "2026-12-17",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `maps.sweco.no` (https://maps.sweco.no); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/maps_sweco_no_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 5582
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
